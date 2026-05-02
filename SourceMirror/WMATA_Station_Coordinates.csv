@@ -1,0 +1,43 @@
+station_name,api_name,station_lat,station_lon,treated
+Anacostia,Anacostia,38.862072,-76.995648,FALSE
+Archives-Navy Memorial,Archives-Navy Memorial-Penn Quarter,38.893893,-77.021902,TRUE
+Ballston-MU,Ballston-MU,38.882071,-77.111845,FALSE
+Bethesda,Bethesda,38.984282,-77.094431,FALSE
+Brookland-CUA,Brookland-CUA,38.933234,-76.994544,FALSE
+Capitol South,Capitol South,38.884968,-77.005137,TRUE
+Clarendon,Clarendon,38.886373,-77.096963,FALSE
+Cleveland Park,Cleveland Park,38.934703,-77.058226,FALSE
+Columbia Heights,Columbia Heights,38.928672,-77.032775,FALSE
+Congress Heights,Congress Heights,38.845334,-76.98817,FALSE
+Court House,Court House,38.891499,-77.08391,FALSE
+Crystal City,Crystal City,38.85779,-77.050589,FALSE
+East Falls Church,East Falls Church,38.885841,-77.157177,FALSE
+Eastern Market,Eastern Market,38.884124,-76.995334,FALSE
+Farragut North,Farragut North,38.903192,-77.039766,TRUE
+Farragut West,Farragut West,38.901311,-77.03981,TRUE
+Federal Center SW,Federal Center SW,38.884958,-77.01586,TRUE
+Federal Triangle,Federal Triangle,38.893757,-77.028218,TRUE
+Foggy Bottom-GWU,Foggy Bottom-GWU,38.900599,-77.050273,TRUE
+Fort Totten,Fort Totten,38.951777,-77.002174,FALSE
+Friendship Heights,Friendship Heights,38.960744,-77.085969,FALSE
+Georgia Ave-Petworth,Georgia Ave-Petworth,38.936077,-77.024728,FALSE
+Grosvenor-Strathmore,Grosvenor-Strathmore,39.029158,-77.10415,FALSE
+Judiciary Square,Judiciary Square,38.896084,-77.016643,TRUE
+L'Enfant Plaza,L'Enfant Plaza,38.884775,-77.021964,TRUE
+McPherson Square,McPherson Square,38.901316,-77.033652,TRUE
+Medical Center,Medical Center,38.999947,-77.097253,FALSE
+NoMa-Gallaudet U,NoMa-Gallaudet U,38.907407,-77.002961,FALSE
+North Bethesda,White Flint,39.048043,-77.113131,FALSE
+Pentagon City,Pentagon City,38.863045,-77.059507,FALSE
+Potomac Ave,Potomac Ave,38.880841,-76.985721,FALSE
+Rhode Island Ave,Rhode Island Ave-Brentwood,38.920741,-76.995984,FALSE
+Shaw-Howard U,Shaw-Howard U,38.912919,-77.022194,FALSE
+Silver Spring,Silver Spring,38.993841,-77.031321,FALSE
+Smithsonian,Smithsonian,38.888022,-77.028232,TRUE
+Stadium-Armory,Stadium-Armory,38.88594,-76.977485,FALSE
+Takoma,Takoma,38.975532,-77.017834,FALSE
+Tenleytown-AU,Tenleytown-AU,38.947808,-77.079615,FALSE
+U Street,U Street/African-Amer Civil War Memorial/Cardozo,38.916489,-77.028938,FALSE
+Van Ness-UDC,Van Ness-UDC,38.94362,-77.063511,FALSE
+Virginia Square-GMU,Virginia Square-GMU,38.88331,-77.104267,FALSE
+Woodley Park,Woodley Park-Zoo/Adams Morgan,38.924999,-77.052648,FALSE
