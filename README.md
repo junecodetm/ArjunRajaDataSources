@@ -1,6 +1,6 @@
 # Arjun Raja Proseminar Paper
 
-This repo contains Arjun Raja's Final Proseminar in Economics thesis, the replication package for data scraping/modeling/figure creation, as well as the web-scraped raw JSCN file for the data collected for analysis.
+This repository contains Arjun Raja’s final Proseminar in Economics thesis, together with the full replication package used to collect, validate, process, and analyze the underlying data. In addition to the paper itself, the repository documents the empirical workflow for the project, including web scraping, data construction, statistical modeling, and figure generation. It also preserves the raw web-scraped JSCN source file and a SourceMirror/ directory with checksum-verified source materials, supporting transparency, reproducibility, and professional archival of the research record.
 
 TITLE:
 Offsetting Levers: The Federal Anchor and the January 2025 Return-to-Office Bundle in Washington, D.C.
